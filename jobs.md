@@ -71,3 +71,33 @@
 - Company size: Not stated; funded regional-language app startup
 - Details: Onboarding, records, HRMS data, insurance and vendor coordination, compliance. 3+ yrs HR ops or generalist. Note: Asks 3+ years HR ops (stretch); posting date and live status unconfirmed.
 - Apply: https://www.instahyre.com/job-490261-associate-hr-operations-at-lokal-bangalore/
+
+## New on 2026-12-13
+
+### 1. Employee Relations Associate - Labcorp
+- Salary: Not disclosed (a third-party machine estimate was below 6 LPA; confirm pay)
+- Location: Bengaluru (remote)
+- Company size: About 71,000 employees
+- Details: Employee relations cases, documentation; graduate, 1-2 yrs HR at a global company, Excel; Workday/ServiceNow preferred. Best level fit. Note: Second shift 2-11 pm IST. Employer posting live on 2026-12-13; started 2026-12-03, closes 2026-12-30.
+- Apply: https://labcorp.wd1.myworkdayjobs.com/external/job/bengaluru-india/employee-relations-associate_2640831
+
+### 2. HR Operations Analyst - insightsoftware
+- Salary: Not disclosed
+- Location: Remote, India
+- Company size: 1,001-5,000 employees (per Himalayas)
+- Details: HR operations, helpdesk tickets, data audits; hands-on Workday and advanced Excel. Note: Asks 3+ years HR ops (stretch); aggregator link, cost to apply not confirmed; another listing says Bengaluru hybrid. Posted 2026-12-01.
+- Apply: https://himalayas.app/companies/insightsoftware/jobs/hr-operations-analyst
+
+### 3. Human Resource Associate - Advantest
+- Salary: Not disclosed (a third-party machine estimate was below 6 LPA; confirm pay)
+- Location: Remote, India
+- Company size: About 6,464 employees (2023, Wikipedia)
+- Details: Employee records, onboarding/offboarding, leave, engagement; 2-6 yrs. Note: Includes office admin and events work. Read via an aggregator; employer page would not load, so live status is unconfirmed. Posted 2026-11-24.
+- Apply: https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001222360306
+
+### 4. HR Operations Analyst - RTX
+- Salary: Not disclosed
+- Location: Bengaluru, Yelahanka (hybrid)
+- Company size: About 185,000 employees (per Built In)
+- Details: Pre-onboarding: offers, background checks, documents, day-1 readiness; 2+ yrs HR ops. Strong skills fit. Note: Singapore business hours. Details from third-party copies; employer page would not load, so live status is unconfirmed. Posted 2026-11-08.
+- Apply: https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/IN-KA-BENGALURU-NORTHGATE--Sy-No-22-Venkatala-Village--SY-NO-22-VENKATALA-VILLAGE-Yelahanka-Hobli/HR-Operations-Analyst_01886310
