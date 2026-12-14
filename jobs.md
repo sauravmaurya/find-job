@@ -101,3 +101,82 @@
 - Company size: About 185,000 employees (per Built In)
 - Details: Pre-onboarding: offers, background checks, documents, day-1 readiness; 2+ yrs HR ops. Strong skills fit. Note: Singapore business hours. Details from third-party copies; employer page would not load, so live status is unconfirmed. Posted 2026-11-08.
 - Apply: https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/IN-KA-BENGALURU-NORTHGATE--Sy-No-22-Venkatala-Village--SY-NO-22-VENKATALA-VILLAGE-Yelahanka-Hobli/HR-Operations-Analyst_01886310
+
+## New on 2026-12-14
+
+### 1. People Support Associate (Talent Mobility) - Stripe
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: not found (large global payments company)
+- Details: HR mobility transactions and helpdesk; 1-2 yrs operations plus HR experience, Workday/HRIS. Note: Mobility and Workday may be gaps; shifts anywhere 6am-10pm. Posted 2026-12-10.
+- Apply: https://stripe.com/jobs/search?gh_jid=8447237
+
+### 2. People Support Associate (Core Ops) - Stripe
+- Salary: Est. 8-12 LPA (third-party estimate, DreamworkHQ, not on posting)
+- Location: Bengaluru (onsite)
+- Company size: not found (large global payments company)
+- Details: People Ops and HRIS support, close to current work. Note: Asks 3+ years HR (stretch); 2pm-11pm UK shift, office-based. Posted 2026-12-10.
+- Apply: https://stripe.com/jobs/search?gh_jid=8447255
+
+### 3. People Support Associate (Recruitment Coordination) - Stripe
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: not found (large global payments company)
+- Details: Recruitment coordination and scheduling; 0-2 yrs. Note: Recruiting side rather than HR ops; flexible shifts incl. 24/7 work, up to 30% travel. Posted 2026-12-10.
+- Apply: https://stripe.com/jobs/search?gh_jid=8447243
+
+### 4. HR Administrator - Version 1
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: not found
+- Details: HR helpdesk first contact, lifecycle admin, letters, HR data; matches Zendesk background. Note: UK hours; graded Senior with no year minimum; aggregator link, cost to apply not confirmed. Posted 2026-12-07.
+- Apply: https://freehire.me/jobs/hr-administrator-version-1-v3mhuy3d
+
+### 5. Human Resources Specialist - G-P (Globalization Partners)
+- Salary: Not disclosed
+- Location: Remote, India
+- Company size: not found
+- Details: Permanent remote HR role at an employer-of-record company. Note: Asks 3+ years HR (stretch); aggregator link, cost to apply not confirmed; employer posting not located. Posted 2026-12-03.
+- Apply: https://himalayas.app/companies/globalization-partners/jobs/human-resources-specialist-7053904583
+
+### 6. HR Admin - Associate - PwC Acceleration Center India
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Onboarding, offboarding, employee queries, HR systems, payroll admin; 1+ yrs. Strong level fit. Note: Aggregator link; another site shows a similar PwC posting as closed, so confirm it is open. Posted 2026-12-02.
+- Apply: https://freehire.me/jobs/hr-admin-associate-pwc-acceleration-center-india-pesbgrw5
+
+### 7. HR Admin - Senior Associate - PwC Acceleration Center India
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Onboarding, offboarding, employee relations, HR metrics and records. Note: Asks 2+ years (slight stretch); aggregator link, live status not confirmed. Posted 2026-12-02.
+- Apply: https://freehire.me/jobs/hr-admin-senior-associate-pwc-acceleration-center-india-dqqxegjl
+
+### 8. HR Operations Analyst - Cognizant
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Onboarding, background verification, HR transactions, reporting and SLAs; direct skills match. Note: Experience and shift not stated; aggregator link, cost to apply not confirmed. Posted 2026-12-02.
+- Apply: https://freehire.me/jobs/hr-operations-analyst-cognizant-tsmabkdr
+
+### 9. Recruitment Onboarding Coordinator - Kinly
+- Salary: Up to 8 LPA (listed)
+- Location: Bengaluru (hybrid)
+- Company size: not found
+- Details: Onboarding, background checks, HR files and HR inbox for APAC and Americas; close fit. Note: 3+ office days, flexible US-team hours; aggregator link, cost to apply not confirmed. Posted 2026-11-27.
+- Apply: https://freehire.me/jobs/recruitment-onboarding-coordinator-kinly-cujlzupx
+
+### 10. Specialist - HRO - Employee Lifecycle Management 4B - Genpact
+- Salary: Est. 6-8 LPA (Glassdoor estimate, not on posting)
+- Location: Bengaluru (onsite)
+- Company size: 10,000+ (approximate)
+- Details: Onboarding through offboarding, exit interviews, HR records; day shift. Very close skills match. Note: Glassdoor listing (sign-in to apply); posting date and live status unconfirmed.
+- Apply: https://www.glassdoor.co.in/job-listing/specialist-hro-employee-lifecycle-management-4b-genpact-JV_IC2940587_KO0,47_KE48,55.htm?jl=1010336773761
+
+### 11. Specialist - HRO - Employee Lifecycle Management 4A - Genpact
+- Salary: Est. 6-8 LPA (Glassdoor estimate, not on posting)
+- Location: Bengaluru (onsite)
+- Company size: 10,000+ (approximate)
+- Details: Hire-to-retire HR shared services: employee consultation, data, grievances. Note: Night shift with rotational offs, 5 days in office; Glassdoor listing, date and live status unconfirmed.
+- Apply: https://www.glassdoor.co.in/job-listing/specialist-hro-employee-lifecycle-management-4a-genpact-JV_IC2940587_KO0,47_KE48,55.htm?jl=1010336773760
