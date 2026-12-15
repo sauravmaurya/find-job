@@ -180,3 +180,68 @@
 - Company size: 10,000+ (approximate)
 - Details: Hire-to-retire HR shared services: employee consultation, data, grievances. Note: Night shift with rotational offs, 5 days in office; Glassdoor listing, date and live status unconfirmed.
 - Apply: https://www.glassdoor.co.in/job-listing/specialist-hro-employee-lifecycle-management-4a-genpact-JV_IC2940587_KO0,47_KE48,55.htm?jl=1010336773760
+
+## New on 2026-12-15
+
+### 1. Human Capital Management - Analyst - HRIS - Goldman Sachs
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: HR systems (HRIS) analyst; 0-2 yrs HR ops, good level fit. Note: Employer inferred from the listing source, not named on the page; aggregator link, cost to apply not confirmed. Posted 2026-12-14.
+- Apply: https://freehire.me/jobs/human-capital-management-analyst-hris-bengaluru-hdpc-fa-us2-oraclecloud-com-cx-3002-qfa5dcgc
+
+### 2. HR Coordinator - Radancy
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: not found
+- Details: Onboarding and offboarding tracking, payroll inputs, HRMS records, HR reports; 2-4 yrs. Strong skills fit. Note: Aggregator link, cost to apply not confirmed. Posted 2026-12-13.
+- Apply: https://www.foundit.in/job/hr-coordinator-radancy-bengaluru-bangalore-70269545
+
+### 3. Background Verification Specialist (BGV) - Senior Associate - State Street
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Background checks with vendors in the Global Employee Onboarding team; SLAs, documents, reports. Note: A job board tags it 0-1 yrs, so pay may be junior; employer page showed only partial text. Posted 2026-12-10.
+- Apply: https://statestreet.wd1.myworkdayjobs.com/en-US/eQuest/job/Background-verification-Specialist--BGV--Senior-Associate_R-802020-2
+
+### 4. Workday Support (EDM) - Associate, HR Solutions - Morgan Stanley
+- Salary: Not disclosed (a third-party estimate for a different level was below 6 LPA; confirm pay)
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Employee service requests, Workday mass uploads, audits, ServiceNow; 2+ yrs. Note: Rotational shifts incl. US hours; you serve Morgan Stanley through Accenture, so check for any client-hire restriction. Aggregator link, cost to apply not confirmed. Posted 2026-12-09.
+- Apply: https://freehire.me/jobs/workday-support-edm-associate-hr-solutions-morgan-stanley-d5op7u4r
+
+### 5. HR Operations Specialist - Koch
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Lifecycle transactions, HR queries, payroll inputs, compliance. Note: Asks 3-5 yrs (stretch) and manufacturing and statutory audit exposure. Aggregator link, cost to apply not confirmed. Posted 2026-12-08.
+- Apply: https://www.foundit.in/job/hr-operations-specialist-koch-bengaluru-bangalore-70184939
+
+### 6. Human Resources Operations Associate - Porter
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: not found
+- Details: Onboarding, separations, transfers, HRMS (Darwinbox preferred), BGV, payroll inputs; 0-2 yrs. Strongest level fit. Note: Aggregator link (stored copy), cost to apply not confirmed. Posted 2026-12-05.
+- Apply: https://freehire.me/jobs/human-resources-operations-associate-porter-un6ifxv2
+
+### 7. Associate - People Operations - Resillion
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: not found
+- Details: Onboarding, contracts, pre-employment checks, exits, HR queries for UK/Europe. Note: Asks 3-4 yrs (stretch); aggregator link, live status unconfirmed. Posted 2026-12-01.
+- Apply: https://freehire.me/jobs/associate-people-operations-resillion-3bnf5nm5
+
+### 8. People Services Associate - HR - Officeworks GCC India
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: not found
+- Details: Lifecycle transactions, HR queries, SuccessFactors data, onboarding and offboarding, letters. Note: Asks 3-5 yrs (stretch); aggregator link, live status unconfirmed. Posted 2026-11-26.
+- Apply: https://freehire.me/jobs/people-services-associate-hr-officeworks-gcc-india-ymbdf26n
+
+### 9. People Operations Specialist (Payroll & Compensation) - Okta
+- Salary: Est. 7 LPA or more (third-party estimate, not on posting)
+- Location: Bengaluru (work mode not stated)
+- Company size: not found
+- Details: Payroll support, Workday audits, employee queries, onboarding audit; 2-3 yrs. Note: Night shift 9pm-5am IST; live status and posting date (2026-11-21, from an aggregator) unconfirmed.
+- Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8405211
