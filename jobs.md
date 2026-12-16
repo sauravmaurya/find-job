@@ -245,3 +245,68 @@
 - Company size: not found
 - Details: Payroll support, Workday audits, employee queries, onboarding audit; 2-3 yrs. Note: Night shift 9pm-5am IST; live status and posting date (2026-11-21, from an aggregator) unconfirmed.
 - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8405211
+
+## New on 2026-12-16
+
+### 1. Sr Specialist HR Ops Services - Target
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: 10,000+ (approximate)
+- Details: HR operations services; 0-2 yrs, graduate, MS Office. Best level fit. Note: Rotating shifts incl. nights and weekends; posting date unknown, apply button present.
+- Apply: https://indiajobs.target.com/job/bengaluru/sr-specialist-hr-ops-services/34386/83813629488
+
+### 2. Associate - HR Admin - Tesco
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: HR shared services admin, queries and reporting within SLAs; HR shared services experience, no year minimum. Note: Indeed listing; posting date and live status unconfirmed.
+- Apply: https://in.indeed.com/viewjob?jk=12dc3cad16ddab58
+
+### 3. HR Service Center Analyst - Nasdaq
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: not found
+- Details: Level 1 HR support to employees globally; degree, Workday preferred; close to your Zendesk query work. Note: Rotational shifts; details from a third-party copy, date and live status unconfirmed.
+- Apply: https://nasdaq.wd1.myworkdayjobs.com/en-US/Global_External_Site/job/HR-Service-Center-Analyst_R0026918
+
+### 4. HCM Business Advisory Analyst, AS (HRdirect) - Deutsche Bank
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Tier-1 HR queries on Workday and ServiceNow for APAC, UK and US. Note: Rotational shifts; experience listed as 0-1 or 2+ yrs on different sites; date and live status unconfirmed.
+- Apply: https://db.wd3.myworkdayjobs.com/de-DE/DBWebsite/job/HCM-Business-Advisory-Analyst--AS_R0433140
+
+### 5. Offboarding, Associate 2 - State Street
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Employee exits, relieving letters, Workday reports, HR-IT-Finance coordination; matches your exit work. Note: A job board tags it 4-5 yrs (stretch); live status unconfirmed. Posted 2026-12-04.
+- Apply: https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Offboarding--Associate-2_R-801718-1
+
+### 6. HRSS Associate - Safeguard Global
+- Salary: Not disclosed
+- Location: Remote, India (listed as an extra location on a Costa Rica posting)
+- Company size: 1,001-5,000 employees (per Remote Rocketship)
+- Details: Global HR shared services across the employee lifecycle; 2+ yrs in a multinational (slight stretch). Note: Confirm India is offered on the application form. Posted 2026-12-08.
+- Apply: https://safeguardglobal.wd3.myworkdayjobs.com/external_careers/job/costa-rica/hrss-associate_r-106412
+
+### 7. Sr HROC Specialist - Target
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: 10,000+ (approximate)
+- Details: HR Operations Center service and follow-up; degree, MS Office, no year minimum. Note: Graded senior; aggregator link, cost to apply not confirmed. Posted 2026-11-16.
+- Apply: https://freehire.me/jobs/sr-hroc-specialist-target-india-target-iu7bq7qw
+
+### 8. Analyst, Benefit Operations (MGS GHR) - MUFG
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Benefits enrolment and terminations, reconciliations, employee queries, audit reports; 2-4 yrs (slight stretch). Note: Benefits-focused; live status unconfirmed. Posted 2026-11-16.
+- Apply: https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/MUFG-Global-Service-Private-Ltd---Bengaluru-BCIT/Analyst--Benefit-Operations-MGS-GHR_10080387-WD-1
+
+### 9. Associate/Sr Associate - People Experience - Zeta
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: not found
+- Details: End-to-end onboarding, exits, HRIS data, dashboards, engagement; very close scope match. Note: Asks 2-4 yrs (slight stretch); posting date unconfirmed.
+- Apply: https://jobs.lever.co/zeta/0540f33b-1576-4727-a835-08b1cd6ebd56
