@@ -310,3 +310,82 @@
 - Company size: not found
 - Details: End-to-end onboarding, exits, HRIS data, dashboards, engagement; very close scope match. Note: Asks 2-4 yrs (slight stretch); posting date unconfirmed.
 - Apply: https://jobs.lever.co/zeta/0540f33b-1576-4727-a835-08b1cd6ebd56
+
+## Added 2026-12-17
+
+### 1. Specialist - People Experience: PhonePe
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: not found
+- Details: HRMS onboarding, offer validation, background checks, exits, benefits, audit trackers; 1-2 yrs HR ops, near exact fit. Note: No posting date and may be old (a similar PhonePe listing is closed); confirm it is live.
+- Apply: https://job-boards.greenhouse.io/phonepe/jobs/7601775003
+
+### 2. HR Operations Analyst (Workday Support): Abercrombie & Fitch Co. (via ANSR)
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: HR helpdesk and Workday case support; 0-3 yrs, close to your Zendesk work. Note: Page also says 25+ yrs (likely a typo); referral-site link, cost to apply not confirmed, skip any paid extras. Posted 2026-12-02.
+- Apply: https://getmereferred.com/job-listing/hr-operations-analyst-t50022681-ansr-bengaluru-to-3-years-experience-337f3b18-3829-45d2-9fa7-c8c06f620937
+
+### 3. Senior Analyst, HR Operations: Diageo
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Senior Analyst HR operations; experience not stated. Note: Graded senior (possible stretch); aggregator link, cost to apply not confirmed. Posted 2026-11-29, though the listing also shows a start date of 2026-10-14.
+- Apply: https://freehire.me/jobs/senior-analyst-hr-operations-diageo-business-services-india-pvt-ltd-gpetyxib
+
+### 4. Associate - Onboarding (HR Associate, Employee Onboarding): Clean Harbors
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: 10,000+ (approximate)
+- Details: US and Canada employee onboarding; any graduate, strong English. Note: Night shift 5pm-2am IST; salary not listed and may be below 6 LPA, confirm first. Employer page open; posted 2026-11-11.
+- Apply: https://careersin.cleanharbors.com/job/68a4b24165308a00366bbe69/associate-onboarding/Bangalore-KA/epycrms/166719
+
+### 5. Global TA Operation Support Specialist I - HR Ops: Hitachi Energy
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Talent acquisition operations with onboarding, Workday and case handling; 1-3 yrs, 12-9pm IST. Note: Listing dates conflict (2026-11-23 vs 2026-10-14); aggregator link, cost to apply not confirmed.
+- Apply: https://freehire.me/jobs/global-ta-operation-support-specialist-i-hr-ops-hitachi-energy-iy5ff6o2
+
+### 6. Associate, People Operations: Teach For India
+- Salary: Not disclosed
+- Location: Mumbai preferred; Bengaluru accepted
+- Company size: not found
+- Details: Onboarding, exits, payroll, PF, HR letters, HRMS data and query tickets; 0-3 yrs, strong scope fit. Note: Non-profit; aggregator link, cost to apply not confirmed. Posted 2026-11-24.
+- Apply: https://freehire.me/jobs/associate-people-operations-teach-for-india-35nijki2
+
+### 7. HR Analyst (HR Employee Data Administration): Finastra
+- Salary: Not disclosed
+- Location: Bengaluru (hybrid)
+- Company size: 1,000+ (approximate)
+- Details: Employee data administration across the lifecycle. Note: Requires 2+ yrs HR ops and 2+ yrs Workday, a stretch unless you have Workday; aggregator link, cost to apply not confirmed. Posted 2026-11-30.
+- Apply: https://freehire.me/jobs/hr-analyst-finastra-rw6wrube
+
+### 8. HR Ops Associate - Background Verification: Instawork
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: not found
+- Details: Background verification cases, vendor coordination, documentation. Note: Requires 2+ yrs hands-on background verification, which your resume does not show. Posted 2026-12-08.
+- Apply: https://job-boards.greenhouse.io/instawork/jobs/4734632006
+
+### 9. HR Operations Specialist: CloudSEK
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: not found
+- Details: End-to-end HR operations, payroll, statutory compliance, KEKA. Note: Asks 3-5 yrs (stretch); no posting date, confirm it is live.
+- Apply: https://job-boards.greenhouse.io/cloudsek/jobs/5250691004
+
+### 10. People Operations Associate: Fam (formerly FamPay)
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: not found
+- Details: People operations: payroll on Keka, PF/ESIC, documentation, insurance. Note: Payroll and statutory experience required (stretch); smaller startup; aggregator link, cost to apply not confirmed. Posted 2026-11-04.
+- Apply: https://freehire.me/jobs/people-operations-associate-fam-mnizvaka
+
+### 11. People Operations Specialist (AI-First): Talview
+- Salary: Not disclosed
+- Location: Remote, India
+- Company size: not found
+- Details: People operations and people analytics with an AI and automation focus; 2+ yrs (listing is inconsistent). Note: Smaller company; aggregator link, live status unconfirmed. Posted 2026-11-23.
+- Apply: https://freehire.me/jobs/people-operations-specialist-ai-first-in-bangalore-talview-n2riopg5
