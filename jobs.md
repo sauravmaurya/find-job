@@ -389,3 +389,47 @@
 - Company size: not found
 - Details: People operations and people analytics with an AI and automation focus; 2+ yrs (listing is inconsistent). Note: Smaller company; aggregator link, live status unconfirmed. Posted 2026-11-23.
 - Apply: https://freehire.me/jobs/people-operations-specialist-ai-first-in-bangalore-talview-n2riopg5
+
+## Added 2026-12-18
+
+### 1. Executive - HR Operations - CBS TAL Enablement: EY (EY GDS)
+- Salary: Competitive (not disclosed)
+- Location: Bengaluru (onsite)
+- Company size: ~390,000 employees globally (EY)
+- Details: EY Talent team HR operations role: compliance, process efficiency, performance appraisal systems, end-to-end attrition analysis and retention, stakeholder management. Asks 4+ yrs HR ops and an MBA, which matches the candidate closely. Work mode not stated on page. Note: Posted 2026-12-08.
+- Apply: https://careers.ey.com/ey/job/Bengaluru-Executive-HR-Operations-CBS-TAL-Enablement-Bangalore-KA-560001/1464451733/
+
+### 2. People Operations Specialist: OneTrust
+- Salary: Not disclosed
+- Location: Bengaluru (hybrid)
+- Company size: approx 3,000+ employees (unverified)
+- Details: 2-3 yrs People Ops/HR shared services. Pre-hire to offboarding lifecycle, Workday data maintenance, first-line people queries, reporting. Office-first (about 3 days). Page shows 'New' label, no date (cached). Note: Posting date unconfirmed.
+- Apply: https://job-boards.greenhouse.io/onetrust/jobs/7851895
+
+### 3. HR Operations Generalist: Sigmoid
+- Salary: Not disclosed
+- Location: Bengaluru (Whitefield) (hybrid)
+- Company size: approx 1,000+ employees (unverified)
+- Details: 2-3 yrs HR ops/shared services. Onboarding, lifecycle changes, exits, probation confirmations, HR letters, HRMS data and reports, Excel, employee queries. Hybrid 3 days office. Posted date not shown (cached page). Note: Posting date unconfirmed.
+- Apply: https://job-boards.greenhouse.io/sigmoid/jobs/8152933002
+
+### 4. HR Service Delivery Analyst: Accenture
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: approx 780,000 employees
+- Details: First responder for Workday hire-to-retire queries, high-volume transactions within SLAs, data audits, compliance. May involve rotational/US shifts. Page retrieved 2026-12-03 (still live then); exact post date not shown. Same role also at ids AIOC-S01675931_en and S01675933_en. Note: Posting date unconfirmed.
+- Apply: https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675932_en
+
+### 5. People Ops: Technology & Operations (HR Operations): DevRev
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: under 500 (unverified)
+- Details: 2-3 yrs HR ops/generalist. End-to-end onboarding and offboarding, letters, HRIS records, employee query first contact, attrition and headcount dashboards. Work mode and posted date not shown (cached). Note: Posting date unconfirmed.
+- Apply: https://job-boards.greenhouse.io/devrev/jobs/5653658004
+
+### 6. HR Specialist, Premium Accounts - Merchant Business: PhonePe
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: approx 5,000+ employees (unverified)
+- Details: HR generalist-leaning: performance reviews, surveys, attrition analysis, policy queries. MBA HR with 1-4 yrs. Includes sales-office visits. Posted date not shown; freshness unverified. Note: Posting date unconfirmed.
+- Apply: https://job-boards.greenhouse.io/phonepe/jobs/7684928003
