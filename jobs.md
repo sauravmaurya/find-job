@@ -433,3 +433,27 @@
 - Company size: approx 5,000+ employees (unverified)
 - Details: HR generalist-leaning: performance reviews, surveys, attrition analysis, policy queries. MBA HR with 1-4 yrs. Includes sales-office visits. Posted date not shown; freshness unverified. Note: Posting date unconfirmed.
 - Apply: https://job-boards.greenhouse.io/phonepe/jobs/7684928003
+
+## New on 2026-12-19
+
+### 1. Separations & Off-boarding Professional: IBM
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Runs the full employee exit process: exit documents, employee and manager queries, ticket handling and escalations, final settlement inputs with payroll, audit reports. Bachelor's degree, no year minimum stated; matches your exit interview and attrition reporting work. Note: Read from a stored copy via an aggregator; posting date and live status unconfirmed; the employer page did not load.
+- Apply: https://ibmglobal.avature.net/en_US/careers/JobDetail/Separations-Off-boarding-Professional/33472
+
+### 2. HR Operations Analyst: GE Vernova
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Daily HR operations transactions, letters, benefits, offboarding, payroll input checks, Workday, ticket resolution within SLA, audit support. Asks 2-3 yrs relevant HR experience, which fits your HR ops time. Note: Aggregator link (The Muse), stored copy; posting date and live status unconfirmed.
+- Apply: https://www.themuse.com/jobs/gevernova/hr-operations-analyst
+
+### 3. HR Ops Associate - South Asia: GE Vernova
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Day-to-day pre-onboarding and onboarding operations, employee and HR service tickets, HR system transactions, employee data and reporting. Close match to your onboarding work. Note: Asks 3+ yrs HR Ops and onboarding (slight stretch); aggregator link (The Muse), stored copy; posting date and live status unconfirmed.
+- Apply: https://www.themuse.com/jobs/gevernova/hr-ops-associate-south-asia
+
