@@ -457,3 +457,32 @@
 - Details: Day-to-day pre-onboarding and onboarding operations, employee and HR service tickets, HR system transactions, employee data and reporting. Close match to your onboarding work. Note: Asks 3+ yrs HR Ops and onboarding (slight stretch); aggregator link (The Muse), stored copy; posting date and live status unconfirmed.
 - Apply: https://www.themuse.com/jobs/gevernova/hr-ops-associate-south-asia
 
+## New on 2026-12-20
+
+### 1. Sr. Associate - People Operations - Zeta
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: not found
+- Details: Runs onboarding for FTEs, consultants and contractors, tracks workflow in Darwinbox, weekly onboarding plans, new-joiner access, feedback analysis. Asks about 1-2 yrs onboarding experience; bachelor's in HR or related. Strong fit. Note: Employer Lever page (free to apply); posting date unconfirmed.
+- Apply: https://jobs.lever.co/zeta/01ccfd8d-8a38-4844-b382-9f578b7de24a
+
+### 2. HR Service Delivery Analyst - Accenture
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: approx 780,000 employees
+- Details: Workday hire-to-retire queries, high-volume HR transactions within SLAs, data audits, onboarding, benefits and payroll support. Close to your Zendesk and onboarding work. Note: Asks 3-5 yrs (stretch); rotational shifts incl. US hours; same role as other Accenture reqs (S01675929, S01675932, S01675933); employer page stored copy, posting date unconfirmed.
+- Apply: https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675930_en
+
+### 3. HR Service Delivery Analyst - Accenture
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: approx 780,000 employees
+- Details: Workday hire-to-retire queries, high-volume HR transactions within SLAs, data audits, onboarding, benefits and payroll support. Close to your Zendesk and onboarding work. Note: Asks 3-5 yrs (stretch); rotational shifts incl. US hours; same role as other Accenture reqs (S01675930, S01675932, S01675933); employer page stored copy, posting date unconfirmed.
+- Apply: https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675929_en
+
+### 4. HR Service Delivery Analyst - Accenture
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: approx 780,000 employees
+- Details: Workday hire-to-retire queries, high-volume HR transactions within SLAs, data audits, onboarding, benefits and payroll support. Close to your Zendesk and onboarding work. Note: Asks 3-5 yrs (stretch); rotational shifts incl. US hours; same role as other Accenture reqs (S01675929, S01675930, S01675932); employer page stored copy, posting date unconfirmed.
+- Apply: https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675933_en
