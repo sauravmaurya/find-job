@@ -486,3 +486,33 @@
 - Company size: approx 780,000 employees
 - Details: Workday hire-to-retire queries, high-volume HR transactions within SLAs, data audits, onboarding, benefits and payroll support. Close to your Zendesk and onboarding work. Note: Asks 3-5 yrs (stretch); rotational shifts incl. US hours; same role as other Accenture reqs (S01675929, S01675930, S01675932); employer page stored copy, posting date unconfirmed.
 - Apply: https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675933_en
+
+## New on 2026-12-21
+
+### 1. Senior Associate - People Experience (Lifecycle Management) - Zeta
+- Salary: Not disclosed
+- Location: Bengaluru (onsite)
+- Company size: not found
+- Details: Onboarding from pre-boarding to post-joining, Day-1 readiness with IT and HR, HRIS data, transfers and offboarding, MIS dashboards, buddy programs. Asks 1-3 yrs HR ops or onboarding, bachelor's (master's preferred). Strong fit with your onboarding and exit work. Note: Employer Lever page (free to apply); posting date unconfirmed.
+- Apply: https://jobs.lever.co/zeta/2beb9e51-3ac4-4950-9b20-8c7fcccb7f9d
+
+### 2. Global Employee Onboarding, Associate 2 - State Street
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: 10,000+ (approximate)
+- Details: Coordinates new-hire onboarding: offer letters and contracts, HR system updates, background checks, right-to-work, IT access, SLA tracking, inductions, reports. Prefers 2+ yrs in HR. Direct match to your Morgan Stanley onboarding work. Note: Aggregator link (The Muse), stored copy; posting date and live status unconfirmed.
+- Apply: https://themuse.com/jobs/statestreet/global-employee-onboarding-associate-2-a0160d
+
+### 3. HR People Operations Specialist (Remote from India) - Jobgether (for an unnamed partner company)
+- Salary: Not disclosed (page says competitive)
+- Location: Remote, India
+- Company size: not found
+- Details: Fully remote, remote-first employer. Onboarding, offboarding, lifecycle, HR records, time-off tracking, reporting. Asks 3-5 yrs HR ops (stretch). Note: Employer not named; aggregator link, cost to apply not confirmed; posting date not shown.
+- Apply: https://www.jobtarget.com/jobs/jt-5dndm90qmj/hr-people-operations-specialist-remote-from-india-india
+
+### 4. Onboarding Operations Specialist - Jobgether (for an unnamed partner company)
+- Salary: USD 28,200-71,400 per year (listed, wide range)
+- Location: Remote, India
+- Company size: not found
+- Details: Fully remote, asynchronous global team. End-to-end onboarding, documents and employment packages, payroll and benefits coordination, data accuracy, audits. Years not stated. Note: Employer not named; permanent status not stated; aggregator link, cost to apply not confirmed; posting date not shown.
+- Apply: https://www.jobtarget.com/jobs/jt-q8c70ow49o/onboarding-operations-specialist-india
