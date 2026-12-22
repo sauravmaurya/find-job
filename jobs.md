@@ -516,3 +516,33 @@
 - Company size: not found
 - Details: Fully remote, asynchronous global team. End-to-end onboarding, documents and employment packages, payroll and benefits coordination, data accuracy, audits. Years not stated. Note: Employer not named; permanent status not stated; aggregator link, cost to apply not confirmed; posting date not shown.
 - Apply: https://www.jobtarget.com/jobs/jt-q8c70ow49o/onboarding-operations-specialist-india
+
+## New on 2026-12-22
+
+### 1. HR Service Delivery Associate - Accenture
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: approx 780,000 employees
+- Details: Backend non-voice HR operations: employee data and HR transactions through Workday, data accuracy, SLA adherence, policy compliance. 0-2 yrs (designation says 1-3), full-time. Close to your Morgan Stanley onboarding and HR query work and your Accenture tenure. Note: Rotational shifts possible; employer page stored copy (retrieved 2026-12-15), apply button present, posting date unconfirmed.
+- Apply: https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01676264_en
+
+### 2. HR Service Delivery Associate - Accenture
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: approx 780,000 employees
+- Details: Tier 1 HR employee support via tickets, email and chat: onboarding, record updates, timesheets, payroll questions, employment verification, grievances, benefits admin, SLA tracking. 0-2 yrs (designation says 1-3), full-time. Direct match to your Zendesk query work. Note: Shift not stated; employer page stored copy (retrieved 2026-12-18), apply button present, posting date unconfirmed.
+- Apply: https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678391_en
+
+### 3. People Operations Specialist - Celonis
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: approx 3,000+ employees (unverified)
+- Details: First-line People support in ServiceNow, employee lifecycle transactions (onboarding, job changes, offboarding) in Workday, SLA management, data audits, document collection, knowledge-base articles. 0-2 yrs in HR, customer service or shared services; good level fit. Note: Aggregator link (The Muse), stored copy; employment type shown as Other, so confirm it is permanent; posting date and live status unconfirmed.
+- Apply: https://themuse.com/jobs/celonis/people-operations-specialist-1d27ad
+
+### 4. Executive - HR Operations - 5X
+- Salary: Not disclosed (page says competitive pay and equity)
+- Location: Remote, India
+- Company size: not found
+- Details: 100% remote company. HR records and compliance, HR reports on headcount, attrition and onboarding, payroll queries, onboarding and offboarding incl. background checks, engagement events. Full-time, 3-4 yrs HR ops (stretch). Note: Smaller company; employer Lever page (free to apply), stored copy; posting date unconfirmed.
+- Apply: https://jobs.lever.co/5xdata/81fe0cfb-8b4a-4413-b4a2-89e172d33fa5
