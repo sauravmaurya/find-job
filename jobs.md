@@ -546,3 +546,12 @@
 - Company size: not found
 - Details: 100% remote company. HR records and compliance, HR reports on headcount, attrition and onboarding, payroll queries, onboarding and offboarding incl. background checks, engagement events. Full-time, 3-4 yrs HR ops (stretch). Note: Smaller company; employer Lever page (free to apply), stored copy; posting date unconfirmed.
 - Apply: https://jobs.lever.co/5xdata/81fe0cfb-8b4a-4413-b4a2-89e172d33fa5
+
+## New on 2026-12-23
+
+### 1. Global HR Operational Analyst - Capco
+- Salary: Not disclosed (application form asks for CTC, no range given)
+- Location: Bengaluru (work mode not stated)
+- Company size: approx 6,000 employees (unverified)
+- Details: Coordinates contingent worker lifecycle (onboarding, changes, offboarding), supports PO creation, keeps audit-ready records, answers HR operational queries with global stakeholders. Years not stated; fits your onboarding, offboarding and records work. Note: Employer Greenhouse page (free to apply, apply button present) but a stored copy from 2026-10-10, so posting date and live status are unconfirmed.
+- Apply: https://job-boards.greenhouse.io/capco/jobs/8210417
