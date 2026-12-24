@@ -555,3 +555,28 @@
 - Company size: approx 6,000 employees (unverified)
 - Details: Coordinates contingent worker lifecycle (onboarding, changes, offboarding), supports PO creation, keeps audit-ready records, answers HR operational queries with global stakeholders. Years not stated; fits your onboarding, offboarding and records work. Note: Employer Greenhouse page (free to apply, apply button present) but a stored copy from 2026-10-10, so posting date and live status are unconfirmed.
 - Apply: https://job-boards.greenhouse.io/capco/jobs/8210417
+
+
+## Added 2026-12-24 (3 new jobs)
+
+### 1. Senior Associate, People Operations - JustAnswer
+- Salary: Not disclosed
+- Location: Remote, India (remote-first)
+- Company size: not found
+- Details: Coordinates onboarding and offboarding, HRIS updates and Excel reports, HR policy and compliance support, engagement programs and process improvement. Prior HR ops or lifecycle experience, no year count stated; tech background preferred, not required. Good fit with your onboarding and lifecycle work. Note: Employer Greenhouse page (free to apply), stored copy; posting date, live status and permanent status unconfirmed.
+- Apply: https://job-boards.greenhouse.io/justanswer/jobs/8126054002
+
+### 2. Employee Experience Associate - Lyzr
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: not found (small AI startup)
+- Details: Day-to-day HR operations: onboarding, documentation, HRIS updates, employee support, confirmations, transitions, exits, benefits and statutory compliance. Asks 1-3 yrs HR operations, which matches your level. Note: Small startup (lower stability tier); employer careers page, stored copy; posting date, live status and salary unconfirmed.
+- Apply: https://careers.lyzr.ai/jobs/560035-employee-experience-associate
+
+### 3. Senior Associate / AM - HR Operations - Interview Kickstart
+- Salary: Not disclosed (page says top-of-the-line compensation)
+- Location: Bengaluru (work mode not stated)
+- Company size: not found
+- Details: Employee lifecycle from pre-onboarding and offer roll-outs to background checks, benefits administration, payroll inputs, HR documentation and data hygiene. Asks 4+ yrs HR operations (stretch, you have about 1.5 yrs in HR ops). Note: Employer Greenhouse page (free to apply), apply form present, stored copy; posting date and live status unconfirmed.
+- Apply: https://job-boards.greenhouse.io/interviewkickstart/jobs/4017126009
+
