@@ -580,3 +580,19 @@
 - Details: Employee lifecycle from pre-onboarding and offer roll-outs to background checks, benefits administration, payroll inputs, HR documentation and data hygiene. Asks 4+ yrs HR operations (stretch, you have about 1.5 yrs in HR ops). Note: Employer Greenhouse page (free to apply), apply form present, stored copy; posting date and live status unconfirmed.
 - Apply: https://job-boards.greenhouse.io/interviewkickstart/jobs/4017126009
 
+
+## New on 2026-12-25
+
+### 1. People Operations Specialist (HR Executive) - Proximity Works
+- Salary: Not disclosed (page says best-in-class salary)
+- Location: Remote, India
+- Company size: not found
+- Details: People ops and HR operations: onboarding/offboarding, probation and confirmation tracking, Indian statutory compliance (PF, ESIC, PT). Asks 4-5 yrs HR ops (matches your tenure). Note: Full-time, permanent status not stated; only apply route found is the Dynamite Jobs aggregator page (cost to apply unclear), no employer link found. Posted about 2026-12-15.
+- Apply: https://dynamitejobs.com/company/proximityworks/remote-job/people-operations-specialist
+
+### 2. HR Service Delivery Analyst - Accenture
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: approx 780,000 employees
+- Details: Workday hire-to-retire HR queries and transactions within SLAs for a global client; full-time. Fits your Zendesk and onboarding work and your Accenture tenure. Note: Asks 2-5 yrs (description says 3-5, stretch); rotational shifts possible; employer page stored copy with apply button, posting date unconfirmed; separate req from other Accenture HR Service Delivery Analyst postings already listed.
+- Apply: https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01676226_en
