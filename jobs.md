@@ -596,3 +596,26 @@
 - Company size: approx 780,000 employees
 - Details: Workday hire-to-retire HR queries and transactions within SLAs for a global client; full-time. Fits your Zendesk and onboarding work and your Accenture tenure. Note: Asks 2-5 yrs (description says 3-5, stretch); rotational shifts possible; employer page stored copy with apply button, posting date unconfirmed; separate req from other Accenture HR Service Delivery Analyst postings already listed.
 - Apply: https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01676226_en
+
+## New on 2026-12-26
+
+### 1. Human Resources Coordinator - HireRight
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: not found (global background screening company)
+- Details: HR admin and coordination: onboarding and offboarding, HR records and trackers, monthly HR database validation, compliance checklists, process audits. Asks 1-3 yrs HR coordination or admin, bachelor's in HR or business; strong fit with your onboarding, exit and records work. Note: Employer iCIMS page (free to apply), stored copy; posting date and live status unconfirmed.
+- Apply: https://careersintl-hireright1.icims.com/jobs/6563/human-resources-coordinator/job
+
+### 2. HR Operations - I (TA Operations Support) - Kaseya
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: approx 4,000+ employees (unverified)
+- Details: Offer creation and approvals in Greenhouse, background and I-9 checks via Sterling, new-hire onboarding, HR data integrity, hiring reports. Asks 2-3 yrs recruitment coordination, HR ops or TA; fits your onboarding and records work. Note: Employer page with apply button, stored copy; posting date and live status unconfirmed.
+- Apply: https://www.kaseya.com/careers/jobs/id/6250850004/
+
+### 3. HR Service Delivery Analyst - Accenture
+- Salary: Not disclosed
+- Location: Bengaluru (work mode not stated)
+- Company size: approx 780,000 employees
+- Details: Subject-matter-expert role in HR case management on Workday: executes and documents client HR processes, handles escalations, root cause analysis, SLA quality checks, daily reporting. Fits your Zendesk and Accenture background. Note: Asks 2-5 yrs (qualifications say 3-5, stretch); Workday and ServiceNow required; employer page stored copy (retrieved 2026-12-16) with apply link, posting date unconfirmed; separate req from other Accenture HR Service Delivery Analyst postings already listed.
+- Apply: https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01676227_en
